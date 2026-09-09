@@ -118,7 +118,9 @@ This is a comprehensive authentication system featuring Google and Facebook OAut
 ![Picture4](https://github.com/user-attachments/assets/bc47abc9-df61-4460-a46f-fe65afbb35c4)
 
 
-5. Admin Panel Audit Logs: 
+5. Admin Panel Audit Logs:
+
+6. Admin tokens logs: 
 
 
 ![Picture6](https://github.com/user-attachments/assets/ff7c487d-ba1f-4176-8e25-cdd22fbc6155)
